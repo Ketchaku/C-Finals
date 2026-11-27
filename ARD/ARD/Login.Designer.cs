@@ -28,8 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoginForm));
             btnRegister = new Button();
-            txtboxNumber = new TextBox();
+            txtboxUser = new TextBox();
             txtboxPassword = new TextBox();
             btnLogin = new Button();
             chckboxShowPass = new CheckBox();
@@ -52,13 +53,14 @@
             btnRegister.UseVisualStyleBackColor = false;
             btnRegister.Click += btnRegister_Click;
             // 
-            // txtboxNumber
+            // txtboxUser
             // 
-            txtboxNumber.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtboxNumber.Location = new Point(414, 232);
-            txtboxNumber.Name = "txtboxNumber";
-            txtboxNumber.Size = new Size(432, 39);
-            txtboxNumber.TabIndex = 1;
+            txtboxUser.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtboxUser.Location = new Point(414, 232);
+            txtboxUser.Name = "txtboxUser";
+            txtboxUser.Size = new Size(432, 39);
+            txtboxUser.TabIndex = 1;
+            txtboxUser.TextChanged += txtboxNumber_TextChanged;
             // 
             // txtboxPassword
             // 
@@ -103,13 +105,13 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackgroundImage = Properties.Resources.login;
+            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1264, 681);
             Controls.Add(chckboxShowPass);
             Controls.Add(btnLogin);
             Controls.Add(txtboxPassword);
-            Controls.Add(txtboxNumber);
+            Controls.Add(txtboxUser);
             Controls.Add(btnRegister);
             MaximizeBox = false;
             Name = "LoginForm";
@@ -121,7 +123,7 @@
         #endregion
 
         private Button btnRegister;
-        private TextBox txtboxNumber;
+        private TextBox txtboxUser;
         private TextBox txtboxPassword;
         private Button btnLogin;
         private CheckBox chckboxShowPass;

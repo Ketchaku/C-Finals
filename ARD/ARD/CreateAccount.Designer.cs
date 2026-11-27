@@ -35,30 +35,33 @@
             btnReturnLogin = new Button();
             btnCreateAccount = new Button();
             txtboxConfirmPass = new TextBox();
+            txtboxStationName = new TextBox();
+            txtboxAddress = new TextBox();
             SuspendLayout();
             // 
             // txtboxCreatePass
             // 
             txtboxCreatePass.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtboxCreatePass.Location = new Point(571, 349);
+            txtboxCreatePass.Location = new Point(571, 376);
             txtboxCreatePass.Name = "txtboxCreatePass";
-            txtboxCreatePass.Size = new Size(267, 35);
+            txtboxCreatePass.Size = new Size(362, 35);
             txtboxCreatePass.TabIndex = 0;
             // 
             // txtboxRegNumber
             // 
             txtboxRegNumber.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtboxRegNumber.Location = new Point(571, 300);
+            txtboxRegNumber.Location = new Point(571, 241);
+            txtboxRegNumber.MaxLength = 12;
             txtboxRegNumber.Name = "txtboxRegNumber";
-            txtboxRegNumber.Size = new Size(267, 35);
+            txtboxRegNumber.Size = new Size(295, 35);
             txtboxRegNumber.TabIndex = 1;
             // 
             // txtboxRegUsername
             // 
             txtboxRegUsername.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtboxRegUsername.Location = new Point(571, 251);
+            txtboxRegUsername.Location = new Point(108, 200);
             txtboxRegUsername.Name = "txtboxRegUsername";
-            txtboxRegUsername.Size = new Size(267, 35);
+            txtboxRegUsername.Size = new Size(368, 35);
             txtboxRegUsername.TabIndex = 2;
             // 
             // btnReturnLogin
@@ -70,7 +73,7 @@
             btnReturnLogin.FlatStyle = FlatStyle.Popup;
             btnReturnLogin.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnReturnLogin.ForeColor = Color.White;
-            btnReturnLogin.Location = new Point(571, 451);
+            btnReturnLogin.Location = new Point(995, 201);
             btnReturnLogin.Name = "btnReturnLogin";
             btnReturnLogin.Size = new Size(87, 34);
             btnReturnLogin.TabIndex = 5;
@@ -87,20 +90,38 @@
             btnCreateAccount.FlatStyle = FlatStyle.Popup;
             btnCreateAccount.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnCreateAccount.ForeColor = Color.White;
-            btnCreateAccount.Location = new Point(751, 451);
+            btnCreateAccount.Location = new Point(897, 279);
             btnCreateAccount.Name = "btnCreateAccount";
             btnCreateAccount.Size = new Size(87, 34);
             btnCreateAccount.TabIndex = 6;
             btnCreateAccount.Text = "Create";
             btnCreateAccount.UseVisualStyleBackColor = false;
+            btnCreateAccount.Click += btnCreateAccount_Click;
             // 
             // txtboxConfirmPass
             // 
             txtboxConfirmPass.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            txtboxConfirmPass.Location = new Point(571, 399);
+            txtboxConfirmPass.Location = new Point(571, 468);
             txtboxConfirmPass.Name = "txtboxConfirmPass";
-            txtboxConfirmPass.Size = new Size(267, 35);
+            txtboxConfirmPass.Size = new Size(362, 35);
             txtboxConfirmPass.TabIndex = 7;
+            // 
+            // txtboxStationName
+            // 
+            txtboxStationName.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtboxStationName.Location = new Point(108, 329);
+            txtboxStationName.Name = "txtboxStationName";
+            txtboxStationName.Size = new Size(368, 35);
+            txtboxStationName.TabIndex = 8;
+            // 
+            // txtboxAddress
+            // 
+            txtboxAddress.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtboxAddress.Location = new Point(108, 468);
+            txtboxAddress.Multiline = true;
+            txtboxAddress.Name = "txtboxAddress";
+            txtboxAddress.Size = new Size(429, 121);
+            txtboxAddress.TabIndex = 9;
             // 
             // CreateAccount
             // 
@@ -110,6 +131,8 @@
             BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
             BackgroundImageLayout = ImageLayout.Stretch;
             ClientSize = new Size(1264, 681);
+            Controls.Add(txtboxAddress);
+            Controls.Add(txtboxStationName);
             Controls.Add(txtboxConfirmPass);
             Controls.Add(btnCreateAccount);
             Controls.Add(btnReturnLogin);
@@ -132,5 +155,7 @@
         private Button btnReturnLogin;
         private Button btnCreateAccount;
         private TextBox txtboxConfirmPass;
+        private TextBox txtboxStationName;
+        private TextBox txtboxAddress;
     }
 }
