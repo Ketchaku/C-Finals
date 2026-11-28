@@ -7,6 +7,9 @@
     <Compile Update="Login.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Shop_Items.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="User_Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>

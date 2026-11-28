@@ -72,11 +72,12 @@
             button2.BackgroundImage = (Image)resources.GetObject("button2.BackgroundImage");
             button2.BackgroundImageLayout = ImageLayout.Stretch;
             button2.FlatStyle = FlatStyle.Popup;
-            button2.Location = new Point(28, 331);
+            button2.Location = new Point(28, 324);
             button2.Name = "button2";
             button2.Size = new Size(231, 55);
             button2.TabIndex = 2;
             button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
             // button3
             // 

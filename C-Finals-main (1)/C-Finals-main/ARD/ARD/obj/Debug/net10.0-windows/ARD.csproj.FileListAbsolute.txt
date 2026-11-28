@@ -65,3 +65,5 @@ C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\obj
 C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\obj\Debug\net10.0-windows\ARD.pdb
 C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\obj\Debug\net10.0-windows\ARD.genruntimeconfig.cache
 C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\obj\Debug\net10.0-windows\ref\ARD.dll
+C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\bin\Debug\net10.0-windows\ARD.runtimeconfig.dev.json
+C:\Users\ARD Water Station\Downloads\C-Finals-main (1)\C-Finals-main\ARD\ARD\obj\Debug\net10.0-windows\ARD.Shop_Items.resources

@@ -5,6 +5,7 @@ using System.Data;
 using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
+using System.Xml.Linq;
 
 namespace ARD
 {
@@ -21,6 +22,14 @@ namespace ARD
         private void btnLogOut_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            Shop_Items shop = new Shop_Items();
+            this.Hide();
+            shop.ShowDialog();
+            this.Show();
         }
     }
 }
